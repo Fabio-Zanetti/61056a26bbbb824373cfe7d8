@@ -27,7 +27,7 @@ function playSound(sound) {
             keyElement.classList.remove('active')
         }, 300);
     }
-}
+};
 
 function playComposition(songArray) {
     let wait = 0;
@@ -38,4 +38,4 @@ function playComposition(songArray) {
         }, wait);
         wait += 250;        
     }
-}
+};
